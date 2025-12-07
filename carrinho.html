@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrinho | Venza</title>
+  <link rel="stylesheet" href="stylecar.css">
+</head>
+
+<body>
+  <header>
+    <a href="#" class="logo">
+      <img width="60px" src="img/logo venza.png" alt="">
+    </a>
+    <nav class="navbar">
+      <a href="index.html#inicio">Início</a>
+      <a href="produtos.html#produtos">Produtos</a>
+      <a href="sobre_nos.html#sobre_nos">Sobre Nós</a>
+      <a href="#contato">Contato</a>
+      <a href="login.html#login">Login</a>
+      <a href="carrinho.html#carrinho"><img width="40px" src="img/carrinho venxa.png" alt="carrinho"></a>
+    </nav>
+  </header>
+<main class="carrinho-page">
+
+  <h1>CARRINHO <span>Clique em finalizar compra para efetuar o seu pedido.</span></h1>
+  <div class="carrinho-box">
+
+    <div class="carrinho-header">
+      <span>Produto</span>
+      <span>Quantidade</span>
+      <span>Preço</span>
+      <span>Excluir</span>
+    </div>
+
+    <div class="produto-item">
+      <div class="produto-info">
+        <img src="img/calça adaptada 2.jpg" alt="">
+        <div>
+          <h3>CALÇA para quem faz uso de fralda ou bolsa</h3>
+          <p>SKU: 2019-02C10-60</p>
+          <p><strong>Estoque:19</strong> Disponível</p>
+          <p>Tamanho de calça: <strong>40</strong></p>
+        </div>
+      </div>
+
+      <div class="quantidade">
+        <button onclick="alterarQtd(-1)">−</button>
+        <span id="qtd">1</span>
+        <button onclick="alterarQtd(1)">+</button>
+      </div>
+
+      <div class="preco">
+        <del>R$ 210,00</del>
+        <strong>R$ 179,00</strong>
+      </div>
+
+      <div class="excluir">🗑️</div>
+    </div>
+
+    <div class="frete-area">
+
+      <div class="frete-esquerda">
+        <label>Calcule o frete:</label>
+        <input type="text" placeholder="09930-260">
+        <button>Calcular</button>
+
+        <label>Cupom de desconto:</label>
+        <input type="text">
+        <button>Usar cupom</button>
+      </div>
+
+      <div class="frete-direita">
+        <p>○ 9 dias úteis — R$ 32,32 (PAC)</p>
+        <p>○ 4 dias úteis — R$ 47,62 (SEDEX)</p>
+
+        <p class="subtotal">Subtotal: <strong>R$ 179,00</strong></p>
+      </div>
+
+    </div>
+
+   
+    <div class="total-area">
+      <p>Total: <strong>R$ 179,00</strong></p>
+      <small>ou em até <strong>2x de R$ 89,50</strong> sem juros</small>
+
+      <div class="acoes">
+        <button class="continuar"><a href="produtos.html#continuar">← CONTINUAR COMPRANDO</a></button>
+        <button class="finalizar"><a href="finaliza.html#finalizar">FINALIZAR COMPRA ✓</a></button>
+      </div>
+    </div>
+
+  </div>
+
+</main>
+
+<script>
+function alterarQtd(valor) {
+  let qtd = document.getElementById("qtd");
+  let atual = parseInt(qtd.innerText);
+  if (atual + valor > 0) qtd.innerText = atual + valor;
+}
+</script>
+  <section id="contato" class="contato">
+  <h2>Fale Conosco</h2>
+  <p>Entre em contato pelo WhatsApp, Instagram ou envie uma mensagem diretamente.</p>
+
+  <div class="contatos-wrapper">
+ 
+    <a href="https://wa.me/5511992803826" target="_blank" class="contato-item whatsapp">
+      <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp">
+      <span>(11) 99280-3826</span>
+    </a>
+
+    <a href="https://www.instagram.com/28_01_.NK" target="_blank" class="contato-item instagram">
+      <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram">
+      <span>@Venza.oficial</span>
+    </a>
+    </form>
+  </div>
+</section>  
+</body>
+</html>
